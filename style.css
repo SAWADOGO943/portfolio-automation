@@ -916,17 +916,44 @@ h1, h2, h3, .brand {
     grid-template-columns: 1fr;
   }
 
+  .sector-switcher {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sector-pill {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+
+  .sector-pill:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
   .hero-visual {
     width: min(100%, 430px);
     margin: 0 auto;
   }
 
   .hero-metrics {
+    grid-template-columns: 1fr;
     gap: 10px;
+    padding-top: 0;
+    border-top: 0;
   }
 
-  .metric-label {
-    font-size: 0.76rem;
+  .metric {
+    display: grid;
+    gap: 2px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+  }
+
+  .metric-value {
+    font-size: 1.3rem;
   }
 
   .section {
@@ -967,18 +994,6 @@ h1, h2, h3, .brand {
 
   .hero-actions .btn {
     width: 100%;
-  }
-
-  .hero-metrics {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .metric {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
   }
 
   .chip-top {
