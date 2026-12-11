@@ -909,11 +909,17 @@ h1, h2, h3, .brand {
   }
 
   .hero {
-    padding: 54px 0 70px;
+    padding: 38px 0 64px;
   }
 
   .hero-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    order: -1;
+    width: min(76%, 280px);
+    margin: 0 auto 12px;
   }
 
   .sector-switcher {
@@ -929,11 +935,6 @@ h1, h2, h3, .brand {
   .sector-pill:last-child {
     grid-column: 1 / -1;
     justify-self: center;
-  }
-
-  .hero-visual {
-    width: min(100%, 430px);
-    margin: 0 auto;
   }
 
   .hero-metrics {
