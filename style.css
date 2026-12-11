@@ -991,20 +991,26 @@ h1, h2, h3, .brand {
     margin-bottom: 32px;
   }
 
-  .sectors-grid,
-  .pricing-grid,
-  .projects-grid,
-  .contact-methods,
+  .mobile-card-rail {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 2px;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-color: var(--primary) rgba(255, 255, 255, 0.08);
+    scrollbar-width: thin;
+  }
+
+  .mobile-card-rail > * {
+    flex: 0 0 min(84vw, 360px);
+    scroll-snap-align: start;
+  }
+
   .simulator-box {
     grid-template-columns: 1fr;
-  }
-
-  .bento-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .bento-large {
-    grid-column: auto;
   }
 
   .simulator-box {
