@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     clinique: {
       title: 'Remplissez votre agenda médical et réduisez les <span class="gradient-text">rendez-vous manqués</span>.',
       subtitle:
-        "Je suis <strong>Steven Youssouf Sawadogo</strong>. J'aide les cliniques et cabinets médicaux à automatiser la prise de rendez-vous, envoyer des rappels patients fiables et répondre instantanément aux demandes d'information 24h/24.",
+        "J'aide les cliniques et cabinets médicaux à automatiser la prise de rendez-vous, envoyer des rappels patients fiables et répondre instantanément aux demandes d'information 24h/24.",
       m1Val: '< 2 min',
       m1Label: 'Réponse aux demandes patients',
       m2Val: '24/7',
