@@ -3,629 +3,696 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Steven Youssouf Sawadogo | Automatisation pour les entreprises
-    </title>
+    <meta
+      name="description"
+      content="Découvrez les solutions CRM et d’automatisation IA de YOUSOUF INOVATION : WhatsApp, rendez-vous, suivi client et fidélisation."
+    />
+    <meta name="theme-color" content="#102c28" />
+    <title>YOUSOUF INOVATION — Catalogue CRM & Automatisation IA</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Halo lumineux interactif -->
-    <div class="cursor-glow" aria-hidden="true"></div>
-
-    <!-- Navigation -->
-    <header class="navbar">
-      <div class="container nav-content">
-        <a href="#accueil" class="brand">
-          <span class="brand-dot"></span>
-          <span>Youssouf<span class="accent">.inovation</span></span>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a
+          class="brand"
+          href="#accueil"
+          aria-label="YOUSOUF INOVATION, accueil"
+        >
+          <span class="brand-mark" aria-hidden="true">Y</span>
+          <span>YOUSOUF <b>INOVATION</b></span>
         </a>
-
-        <nav class="nav-links" id="navLinks">
-          <a href="#secteurs">Secteurs</a>
-          <a href="#expertise">Compétences</a>
-          <a href="#solutions">Mes Offres</a>
-          <a href="#projets">Réalisations</a>
-          <a href="#simulateur">Simulateur</a>
-          <a href="#contact" class="btn btn-sm btn-primary">Me contacter</a>
-        </nav>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
-          <span></span>
-          <span></span>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-controls="navLinks"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
         </button>
+        <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+          <a href="#solutions">Nos solutions</a>
+          <a href="#budget">Comprendre le budget</a>
+          <a href="#methode">Notre méthode</a>
+          <a class="nav-contact" href="#contact"
+            >Parlons de votre projet <span aria-hidden="true">↗</span></a
+          >
+        </nav>
       </div>
     </header>
 
     <main>
-      <!-- Section Héro -->
-      <section id="accueil" class="hero">
-        <div class="container hero-grid">
-          <div class="hero-text reveal">
-            <div class="badge">
-              <span class="pulse"></span> IA & automatisation au service de
-              votre croissance
-            </div>
-
-            <!-- Sélecteur interactif de secteur -->
-            <div
-              class="sector-switcher"
-              role="group"
-              aria-label="Choisir un secteur"
-            >
-              <button
-                type="button"
-                class="sector-pill active"
-                data-sector="clinique"
+      <section class="hero" id="accueil">
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <h1>
+              Simplifions votre relation client.<br /><em
+                >Accélérez votre croissance.</em
               >
-                Clinique Médicale
-              </button>
-              <button type="button" class="sector-pill" data-sector="hotel">
-                Hôtellerie
-              </button>
-              <button
-                type="button"
-                class="sector-pill"
-                data-sector="immobilier"
-              >
-                Immobilier
-              </button>
-              <button type="button" class="sector-pill" data-sector="boutique">
-                Boutique e-commerce
-              </button>
-              <button
-                type="button"
-                class="sector-pill"
-                data-sector="restauration"
-              >
-                Restauration
-              </button>
-            </div>
-
-            <h1 id="heroTitle">
-              Accueillez chaque patient plus facilement et réduisez les
-              <span class="gradient-text">rendez-vous manqués</span>.
             </h1>
-            <p class="hero-subtitle" id="heroSubtitle">
-              Automatisez l'accueil des demandes, les rappels et le suivi pour
-              libérer du temps à votre équipe tout en accompagnant mieux vos
-              patients.
+            <p class="hero-intro">
+              Des outils intelligents pour répondre plus vite, ne plus oublier
+              vos prospects et libérer votre équipe des tâches répétitives.
             </p>
-
-            <div class="hero-actions">
-              <a href="#contact" class="btn btn-primary">Me contacter</a>
-              <a href="#projets" class="btn btn-outline"
-                >Voir les cas concrets</a
+            <div class="hero-buttons">
+              <a class="button button-lime" href="#solutions"
+                >Explorer les solutions <span aria-hidden="true">↓</span></a
+              >
+              <a class="button button-ghost" href="#contact"
+                >Échanger sur mon projet <span aria-hidden="true">↗</span></a
               >
             </div>
+            <div class="hero-footnote">
+              <span class="status-dot" aria-hidden="true"></span>
+              Une approche simple, sur mesure et pensée pour votre activité
+            </div>
+          </div>
+          <aside class="hero-profile" aria-label="Votre consultant">
+            <div class="photo-frame">
+              <img
+                src="ma photo.jpeg"
+                alt="Sawadogo Steven Youssouf, consultant CRM et automatisation IA"
+              />
+            </div>
+            <div class="photo-label">
+              <strong>Sawadogo Steven Youssouf</strong>
+              <small>Consultant CRM & Automatisation IA</small>
+            </div>
+          </aside>
+        </div>
+        <div class="hero-bottom container">
+          <span>YOUSOUF INOVATION</span><span>ABIDJAN · CÔTE D’IVOIRE</span
+          ><a href="#bienvenue"
+            >Découvrir notre approche <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
 
-            <div class="hero-metrics">
-              <div class="metric">
-                <span class="metric-value" id="metric1Val">Patients</span>
-                <span class="metric-label" id="metric1Label"
-                  >mieux accompagnés</span
-                >
-              </div>
-              <div class="metric">
-                <span class="metric-value" id="metric2Val">Rappels</span>
-                <span class="metric-label" id="metric2Label"
-                  >envoyés avant les rendez-vous</span
-                >
-              </div>
-              <div class="metric">
-                <span class="metric-value" id="metric3Val">Suivi</span>
-                <span class="metric-label" id="metric3Label"
-                  >après chaque consultation</span
+      <section class="welcome section-pad" id="bienvenue">
+        <div class="container welcome-layout">
+          <div class="section-kicker">
+            <span>01</span><span>Bienvenue chez YOUSOUF INOVATION</span>
+          </div>
+          <div class="welcome-copy">
+            <h2>
+              Votre relation client<br />mérite une <em>nouvelle dimension.</em>
+            </h2>
+            <div class="welcome-text">
+              <p>
+                Je suis Sawadogo Steven Youssouf, consultant CRM &
+                Automatisation IA, et fondateur de YOUSOUF INOVATION.
+                J’accompagne les entreprises dans l’amélioration de leur
+                relation client grâce à des solutions intelligentes qui
+                simplifient leur quotidien et les aident à mieux gérer leurs
+                activités.
+              </p>
+              <p>
+                Trop d’entreprises perdent des opportunités parce qu’elles
+                répondent tard, oublient de recontacter leurs prospects ou
+                consacrent trop de temps aux tâches répétitives. De l’accueil
+                automatique sur WhatsApp à la gestion des rendez-vous et la
+                fidélisation, nous mettons en place des outils simples,
+                efficaces et adaptés à vos besoins.
+              </p>
+              <div class="promise">
+                <span class="promise-star" aria-hidden="true">✳</span
+                ><span
+                  ><b>Notre engagement</b><br />Des outils simples, efficaces et
+                  un accompagnement sur mesure.</span
                 >
               </div>
             </div>
           </div>
-
-          <!-- Carte Photo & Profil -->
-          <div class="hero-visual reveal">
-            <div class="profile-card">
-              <div class="profile-frame">
-                <img
-                  src="Portrait corporate d’un homme africain en costume.png"
-                  alt="Portrait de Steven Youssouf Sawadogo"
-                  id="profileImage"
-                  onerror="
-                    this.style.display = 'none';
-                    document.getElementById('imageFallback').style.display =
-                      'flex';
-                  "
-                />
-                <div class="image-fallback" id="imageFallback">
-                  <span>SYS</span>
-                  <small>Photo de profil</small>
-                </div>
-              </div>
-              <div class="profile-caption">
-                <strong>Sawadogo Steven Youssouf</strong>
-                <span
-                  >Consultant en automatisation & Marketing intelligent</span
-                >
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
-      <!-- Section Secteurs d'Intervention -->
-      <section id="secteurs" class="section section-alt">
+      <section class="solutions section-pad" id="solutions">
         <div class="container">
-          <div class="section-header reveal">
-            <span class="section-tag">Solutions par secteur</span>
-            <h2>Des réponses concrètes aux défis de votre activité</h2>
-            <p>
-              Attirez les bons prospects, répondez rapidement et gardez le lien
-              avec vos clients grâce à un accompagnement adapté à votre secteur.
-            </p>
-          </div>
-
-          <div class="sectors-grid mobile-card-rail">
-            <article class="sector-card reveal">
-              <h3>Cliniques & cabinets médicaux</h3>
-              <p class="sector-lead">
-                Libérez du temps à l’accueil et facilitez le parcours de chaque
-                patient.
-              </p>
-              <ul class="offer-list">
-                <li>Réponse rapide aux questions fréquentes</li>
-                <li>Demandes de rendez-vous mieux organisées</li>
-                <li>Rappels envoyés avant les consultations</li>
-                <li>Suivi après le rendez-vous et avis clients</li>
-              </ul>
-            </article>
-
-            <article class="sector-card reveal">
-              <h3>Hôtels & résidences</h3>
-              <p class="sector-lead">
-                Simplifiez les échanges avec vos voyageurs, avant, pendant et
-                après leur séjour.
-              </p>
-              <ul class="offer-list">
-                <li>Réponses rapides sur les chambres et les tarifs</li>
-                <li>Informations pratiques accessibles aux voyageurs</li>
-                <li>Suivi des demandes de réservation</li>
-                <li>Messages de fidélisation et avis après le séjour</li>
-              </ul>
-            </article>
-
-            <article class="sector-card reveal">
-              <h3>Agences & promoteurs immobiliers</h3>
-              <p class="sector-lead">
-                Consacrez plus de temps aux bons contacts et aux visites utiles.
-              </p>
-              <ul class="offer-list">
-                <li>Demandes entrantes centralisées et mieux suivies</li>
-                <li>Prospects orientés selon leur besoin</li>
-                <li>Visites et prises de contact facilitées</li>
-                <li>Relances régulières jusqu’à la décision</li>
-              </ul>
-            </article>
-
-            <article class="sector-card reveal">
-              <h3>Boutiques e-commerce</h3>
-              <p class="sector-lead">
-                Accompagnez les clients de leur première question jusqu’à
-                l’après-vente.
-              </p>
-              <ul class="offer-list">
-                <li>
-                  Réponses sur les produits et les conditions de livraison
-                </li>
-                <li>Suivi des commandes et informations utiles</li>
-                <li>Relances des paniers en attente</li>
-                <li>Messages de fidélisation après l’achat</li>
-              </ul>
-            </article>
-
-            <article class="sector-card reveal">
-              <h3>Restaurants</h3>
-              <p class="sector-lead">
-                Facilitez les réservations et restez disponible pour vos
-                clients.
-              </p>
-              <ul class="offer-list">
-                <li>Réponses sur les horaires et le menu</li>
-                <li>Demandes de réservation prises en charge</li>
-                <li>Confirmations et rappels utiles</li>
-                <li>Suivi après la visite et avis clients</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section Compétences (Bento Grid) -->
-      <section id="expertise" class="section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-tag">Ce que je mets en place</span>
-            <h2>Une activité mieux organisée, des clients mieux accompagnés</h2>
-            <p>
-              Des solutions pensées autour de vos objectifs : gagner du temps,
-              convertir davantage de demandes et fidéliser votre clientèle.
-            </p>
-          </div>
-
-          <div class="bento-grid mobile-card-rail">
-            <article class="bento-card bento-large reveal">
-              <h3>Chaque demande bien suivie</h3>
-              <p>
-                Centralisez les demandes et accompagnez chaque prospect de son
-                premier message jusqu’à la vente, au rendez-vous ou à la
-                réservation.
-              </p>
-              <ul class="tag-list">
-                <li>Demandes organisées</li>
-                <li>Relances sans oubli</li>
-                <li>Rendez-vous facilités</li>
-              </ul>
-            </article>
-
-            <article class="bento-card reveal">
-              <h3>Des réponses rapides, même en dehors des horaires</h3>
-              <p>
-                Répondez aux questions courantes, présentez vos services et
-                dirigez chaque demande vers la bonne personne.
-              </p>
-              <ul class="tag-list">
-                <li>Accueil disponible</li>
-                <li>Informations cohérentes</li>
-                <li>Équipe mieux disponible</li>
-              </ul>
-            </article>
-
-            <article class="bento-card reveal">
-              <h3>Plus de prospects, moins de tâches répétitives</h3>
-              <p>
-                Faites connaître vos offres, recueillez les demandes sur vos
-                canaux habituels et concentrez-vous sur les échanges qui
-                comptent.
-              </p>
-              <ul class="tag-list">
-                <li>Campagnes ciblées</li>
-                <li>Contenus marketing assistés</li>
-                <li>Contacts mieux qualifiés</li>
-              </ul>
-            </article>
-
-            <article class="bento-card bento-large reveal">
-              <h3>Des clients qui reviennent</h3>
-              <p>
-                Gardez le contact après une vente ou une prestation, encouragez
-                les avis et faites découvrir vos nouvelles offres.
-              </p>
-              <ul class="tag-list">
-                <li>Messages de fidélisation</li>
-                <li>Avis clients</li>
-                <li>Résultats suivis</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section Offres Clés en Main -->
-      <section id="solutions" class="section section-alt">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-tag">Un accompagnement adapté</span>
-            <h2>Du premier contact à la fidélisation</h2>
-          </div>
-
-          <div class="pricing-grid mobile-card-rail">
-            <article class="offer-card reveal">
-              <span class="offer-tier">01 • Accueil & réactivité</span>
-              <h3>Ne laissez plus une demande sans réponse</h3>
-              <p class="offer-desc">
-                Répondez rapidement aux nouveaux contacts et donnez à votre
-                équipe une vue claire sur chaque demande.
-              </p>
-              <ul class="offer-list">
-                <li>Accueil des demandes sur vos canaux</li>
-                <li>Réponses aux questions courantes</li>
-                <li>Transmission au bon interlocuteur</li>
-                <li>Suivi centralisé des contacts</li>
-              </ul>
-              <a href="#contact" class="btn btn-outline btn-block"
-                >Parler de cette solution</a
-              >
-            </article>
-
-            <article class="offer-card offer-featured reveal">
-              <div class="featured-badge">La plus demandée</div>
-              <span class="offer-tier">02 • Conversion</span>
-              <h3>Transformez plus de demandes en clients</h3>
-              <p class="offer-desc">
-                Identifiez les besoins prioritaires, facilitez la prise de
-                rendez-vous ou de réservation et relancez au bon moment.
-              </p>
-              <ul class="offer-list">
-                <li>Qualification des demandes entrantes</li>
-                <li>Prise de rendez-vous ou réservation facilitée</li>
-                <li>Relances personnalisées</li>
-                <li>Suivi jusqu’à la décision</li>
-              </ul>
-              <a href="#contact" class="btn btn-primary btn-block"
-                >Parler de cette solution</a
-              >
-            </article>
-
-            <article class="offer-card reveal">
-              <span class="offer-tier">03 • Fidélisation & croissance</span>
-              <h3>Donnez envie à vos clients de revenir</h3>
-              <p class="offer-desc">
-                Restez présent après la vente, encouragez les recommandations et
-                valorisez vos nouvelles offres.
-              </p>
-              <ul class="offer-list">
-                <li>Messages de suivi après une prestation</li>
-                <li>Campagnes adaptées à vos clients</li>
-                <li>Collecte d’avis et de recommandations</li>
-                <li>Amélioration selon vos résultats</li>
-              </ul>
-              <a href="#contact" class="btn btn-outline btn-block"
-                >Parler de cette solution</a
-              >
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section Projets & Études de Cas -->
-      <section id="projets" class="section">
-        <div class="container">
-          <div class="section-header reveal">
-            <span class="section-tag">Cas d’usage</span>
-            <h2>Des idées concrètes pour votre activité</h2>
-          </div>
-
-          <div class="filter-bar reveal" role="tablist">
-            <button class="filter-btn active" data-filter="all">
-              Tous les secteurs
-            </button>
-            <button class="filter-btn" data-filter="clinique">
-              Clinique Médicale
-            </button>
-            <button class="filter-btn" data-filter="hotel">Hôtellerie</button>
-            <button class="filter-btn" data-filter="immobilier">
-              Immobilier
-            </button>
-          </div>
-
-          <div class="projects-grid mobile-card-rail">
-            <article class="project-card reveal" data-category="clinique">
-              <div class="project-top">
-                <span class="project-badge">Parcours Patient</span>
-                <span class="project-sector">Clinique Médicale</span>
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">
+                <span>02</span><span>Le catalogue</span>
               </div>
-              <h3>Des rendez-vous mieux suivis</h3>
-              <p>
-                Orientation des patients selon la spécialité recherchée,
-                confirmation instantanée du créneau et envoi automatique de
-                rappels 24h et 2h avant la consultation.
-              </p>
-              <div class="project-result">
-                <strong>Objectif :</strong> Libérer du temps à l’accueil et
-                réduire les oublis de rendez-vous.
-              </div>
-            </article>
-
-            <article class="project-card reveal" data-category="hotel">
-              <div class="project-top">
-                <span class="project-badge">Expérience Voyageur</span>
-                <span class="project-sector">Hôtellerie</span>
-              </div>
-              <h3>Un accueil voyageur plus fluide</h3>
-              <p>
-                Réponse immédiate aux demandes de disponibilité, accompagnement
-                automatique avant l'arrivée et sollicitation d'avis clients dès
-                le check-out.
-              </p>
-              <div class="project-result">
-                <strong>Objectif :</strong> Faciliter les réservations directes
-                et encourager les voyageurs à revenir.
-              </div>
-            </article>
-
-            <article class="project-card reveal" data-category="immobilier">
-              <div class="project-top">
-                <span class="project-badge">Qualification Acquéreur</span>
-                <span class="project-sector">Immobilier</span>
-              </div>
-              <h3>Des visites mieux préparées</h3>
-              <p>
-                Accueil immédiat des prospects acheteurs ou locataires,
-                qualification automatique du budget, du secteur et du délai
-                avant proposition d'un créneau de visite.
-              </p>
-              <div class="project-result">
-                <strong>Objectif :</strong> Organiser les visites et garder le
-                contact avec les prospects motivés.
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section Simulateur Interactif de Gain de Temps -->
-      <section id="simulateur" class="section section-alt">
-        <div class="container">
-          <div class="simulator-box reveal">
-            <div class="sim-info">
-              <span class="section-tag">Simulateur de Gain de Temps</span>
               <h2>
-                Et si votre équipe consacrait moins de temps aux tâches
-                répétitives ?
+                Nos solutions pour<br />votre entreprise<span
+                  class="heading-dot"
+                  >.</span
+                >
               </h2>
-              <p>
-                Ajustez le nombre de demandes reçues pour estimer le temps que
-                votre équipe pourrait consacrer davantage à ses clients.
-              </p>
-
-              <div class="slider-group">
-                <div class="slider-header">
-                  <label for="leadsRange"
-                    >Nombre de demandes reçues / mois :</label
-                  >
-                  <strong id="leadsOutput">120 demandes</strong>
-                </div>
-                <input
-                  type="range"
-                  id="leadsRange"
-                  min="20"
-                  max="1000"
-                  step="10"
-                  value="120"
-                />
-              </div>
             </div>
+            <p>
+              Choisissez le bon point de départ. Chaque solution s’adapte à vos
+              outils, vos objectifs et votre façon de travailler.
+            </p>
+          </div>
 
-            <div class="sim-results">
-              <div class="sim-stat">
-                <span class="sim-label"
-                  >Heures de traitement potentiellement économisées / mois</span
-                >
-                <strong class="sim-number" id="hoursSaved">30 h</strong>
+          <div class="solution-grid">
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">01</span
+                ><span class="solution-icon" aria-hidden="true">↗</span>
               </div>
-              <div class="sim-stat">
-                <span class="sim-label"
-                  >Actions de suivi répétitives automatisées / mois</span
-                >
-                <strong class="sim-number" id="autoMessages">600</strong>
+              <p class="card-category">WhatsApp · Prospection</p>
+              <h3>Assistant commercial WhatsApp 24h/24</h3>
+              <p class="card-description">
+                Un assistant virtuel intelligent sur WhatsApp Business qui
+                répond instantanément, présente vos services et repère les
+                prospects réellement intéressés, même en dehors des heures
+                d’ouverture.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>
+                  Répond aux questions sur vos prix, horaires et services.
+                </li>
+                <li>Recueille les informations des prospects.</li>
+                <li>
+                  Identifie les besoins et oriente les clients vers votre
+                  équipe.
+                </li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>170 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>136 900 <small>FCFA / mois</small></strong>
+                </div>
               </div>
-              <p class="sim-note">
-                *Estimation indicative : 15 minutes de traitement par demande et
-                jusqu’à 5 actions de suivi. Le gain réel dépend de votre
-                organisation.
+              <p class="card-note">
+                Plateforme, WhatsApp, messages et suivi inclus.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">02</span
+                ><span class="solution-icon" aria-hidden="true">◷</span>
+              </div>
+              <p class="card-category">Agenda · Réservation</p>
+              <h3>Prise de rendez-vous automatisée</h3>
+              <p class="card-description">
+                Un système connecté à votre agenda : vos clients choisissent
+                leur créneau et reçoivent confirmations et rappels avant le
+                rendez-vous.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Propose les créneaux disponibles.</li>
+                <li>Enregistre automatiquement les rendez-vous.</li>
+                <li>Envoie confirmations et rappels par WhatsApp et SMS.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>150 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>136 900 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Les éventuels frais SMS sont facturés selon la consommation.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">03</span
+                ><span class="solution-icon" aria-hidden="true">◎</span>
+              </div>
+              <p class="card-category">CRM · Suivi commercial</p>
+              <h3>Suivi et relance automatique des prospects</h3>
+              <p class="card-description">
+                Regroupez vos prospects au même endroit et assurez un suivi
+                régulier. Votre commercial est averti lorsqu’une intervention
+                est nécessaire.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Centralise les informations de vos prospects.</li>
+                <li>Envoie automatiquement des messages de suivi.</li>
+                <li>Rappelle à votre commercial qui recontacter.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>150 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>136 900 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Gestion centralisée de votre pipeline commercial.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">04</span
+                ><span class="solution-icon" aria-hidden="true">☆</span>
+              </div>
+              <p class="card-category">Réputation · Avis clients</p>
+              <h3>Avis clients automatisés</h3>
+              <p class="card-description">
+                Après un achat ou une prestation, votre client reçoit un message
+                personnalisé avec un lien direct pour partager son expérience.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Demande un avis après une prestation.</li>
+                <li>Facilite l’accès à votre espace d’avis.</li>
+                <li>Vous aide à recueillir des témoignages authentiques.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>150 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>130 000 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Boostez votre e-réputation et la confiance de vos prospects.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">05</span
+                ><span class="solution-icon" aria-hidden="true">↺</span>
+              </div>
+              <p class="card-category">Fidélisation · Campagnes</p>
+              <h3>Réactivation de votre base clients</h3>
+              <p class="card-description">
+                Reprenez contact avec vos anciens clients grâce à des messages
+                personnalisés sur vos nouveautés ou offres spéciales.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Recontacte vos anciens clients.</li>
+                <li>Présente vos nouvelles offres et promotions.</li>
+                <li>Encourage vos clients à revenir.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>130 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>125 000 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Campagne ponctuelle possible : 30 000 à 50 000 FCFA, hors frais
+                techniques.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">06</span
+                ><span class="solution-icon" aria-hidden="true">⌘</span>
+              </div>
+              <p class="card-category">Site web · Assistant IA</p>
+              <h3>Chat intelligent pour votre site web</h3>
+              <p class="card-description">
+                Une fenêtre de discussion ajoutée à votre site actuel — sans le
+                refaire — pour accueillir les visiteurs et faciliter leur prise
+                de contact.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Accueille les visiteurs 24h/24 et répond aux questions.</li>
+                <li>Récupère coordonnées et besoins.</li>
+                <li>Peut orienter les visiteurs vers WhatsApp.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>130 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel estimatif</span
+                  ><strong class="price-small"
+                    >100 500 <small>FCFA sans WhatsApp</small><br />130 900
+                    <small>FCFA avec WhatsApp</small></strong
+                  >
+                </div>
+              </div>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">07</span
+                ><span class="solution-icon" aria-hidden="true">◷</span>
+              </div>
+              <p class="card-category">Rappels · Revenus récurrents</p>
+              <h3>Rappels périodiques et entretien récurrent</h3>
+              <p class="card-description">
+                Recontactez automatiquement vos clients au bon moment :
+                entretien, révision, renouvellement de contrat ou échéance
+                importante.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>Enregistre les dates importantes.</li>
+                <li>Envoie automatiquement les rappels aux clients.</li>
+                <li>
+                  Avertit votre équipe lorsqu’une intervention est nécessaire.
+                </li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>150 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>130 000 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Fidélisez votre clientèle et sécurisez vos revenus récurrents.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+
+            <article class="solution-card">
+              <div class="card-top">
+                <span class="solution-number">08</span
+                ><span class="solution-icon" aria-hidden="true">↗</span>
+              </div>
+              <p class="card-category">Onboarding · Gestion de dossiers</p>
+              <h3>Démarrage client et collecte de documents</h3>
+              <p class="card-description">
+                Dès qu’un client s’inscrit ou valide un dossier, il reçoit les
+                étapes à suivre et les rappels si des pièces manquent.
+              </p>
+              <h4>Ce qu’il fait</h4>
+              <ul>
+                <li>
+                  Envoie les consignes de démarrage et les documents requis.
+                </li>
+                <li>Relance les clients lorsque des pièces manquent.</li>
+                <li>Facilite le suivi des dossiers.</li>
+              </ul>
+              <div class="price-box">
+                <div>
+                  <span>Installation · une seule fois</span
+                  ><strong>130 000 <small>FCFA</small></strong>
+                </div>
+                <div>
+                  <span>Budget mensuel</span
+                  ><strong>120 000 <small>FCFA / mois</small></strong>
+                </div>
+              </div>
+              <p class="card-note">
+                Accélérez l’onboarding et réduisez la charge administrative.
+              </p>
+              <a class="card-link" href="#contact"
+                >Parlons de cette solution <span aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="budget section-pad" id="budget">
+        <div class="container">
+          <div class="section-kicker">
+            <span>03</span><span>Clarté & transparence</span>
+          </div>
+          <div class="budget-layout">
+            <div class="budget-copy">
+              <p class="eyebrow">Comprendre votre budget mensuel</p>
+              <h2>Pas de frais cachés.<br /><em>Tout est expliqué.</em></h2>
+              <p>
+                Certains abonnements et frais techniques sont nécessaires au
+                fonctionnement des automatisations. Ils s’ajoutent aux
+                honoraires de suivi indiqués sur chaque fiche.
+              </p>
+              <p class="budget-footnote">
+                Les consommations de messages sont estimatives et ajustables
+                selon votre volume réel d’échanges.
+              </p>
+            </div>
+            <div class="cost-card">
+              <div class="cost-heading">
+                <span>Frais techniques estimés</span><span>Par mois</span>
+              </div>
+              <div class="cost-row">
+                <span
+                  >Plateforme de gestion<br /><small
+                    >CRM / Automation</small
+                  ></span
+                ><strong>58 500 FCFA</strong>
+              </div>
+              <div class="cost-row">
+                <span>Application WhatsApp Business API</span
+                ><strong>17 400 FCFA</strong>
+              </div>
+              <div class="cost-row">
+                <span>Consommation de messages WhatsApp</span
+                ><strong>5 000–6 000 FCFA</strong>
+              </div>
+              <div class="cost-total">
+                <span>Total technique<br /><small>avec WhatsApp</small></span
+                ><strong>80 900–81 900<br /><small>FCFA / mois</small></strong>
+              </div>
+              <p class="cost-note">
+                Pour une solution sans WhatsApp (ex. chat web seul), seul
+                l’abonnement plateforme est retenu : <b>58 500 FCFA / mois.</b>
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Section Contact -->
-      <section id="contact" class="section">
+      <section class="payment section-pad">
         <div class="container">
-          <div class="section-header reveal">
-            <span class="section-tag">Échangeons</span>
-            <h2>Parlons de votre prochain projet</h2>
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">
+                <span>04</span><span>À votre convenance</span>
+              </div>
+              <h2>Deux façons simples<br />de gérer vos paiements.</h2>
+            </div>
             <p>
-              Une question ou une idée à concrétiser ? Choisissez le moyen de
-              contact qui vous convient, je serai ravi d’échanger avec vous.
+              Choisissez le mode de gestion qui vous convient. Dans les deux
+              cas, vous connaissez vos coûts à l’avance.
             </p>
           </div>
+          <div class="payment-grid">
+            <article class="payment-card">
+              <span class="payment-index">OPTION 01</span>
+              <h3>Gestion directe</h3>
+              <p>
+                Vous réglez directement les abonnements et frais techniques
+                auprès des fournisseurs.
+              </p>
+              <div class="payment-takeaway">
+                <span aria-hidden="true">↗</span> À YOUSOUF INOVATION : frais
+                d’installation et honoraires de suivi.
+              </div>
+            </article>
+            <article class="payment-card payment-card-dark">
+              <span class="payment-index">OPTION 02</span>
+              <h3>Gestion tout-en-un</h3>
+              <p>
+                Vous nous versez un montant mensuel global unique : nous réglons
+                les abonnements et fournisseurs.
+              </p>
+              <div class="payment-takeaway">
+                <span aria-hidden="true">✳</span> Une tranquillité d’esprit,
+                sans gestion administrative.
+              </div>
+            </article>
+          </div>
+          <div class="terms">
+            <h3>Conditions commerciales</h3>
+            <div class="terms-grid">
+              <p>
+                <b>Installation</b>Payable une seule fois lors de la mise en
+                place initiale.
+              </p>
+              <p>
+                <b>Acompte à la commande</b>70 % au démarrage du projet, 30 %
+                avant la mise en service.
+              </p>
+              <p>
+                <b>Facturation mensuelle</b>Le suivi, la maintenance et les
+                accès plateforme sont facturés chaque mois.
+              </p>
+              <p>
+                <b>Frais techniques</b>Les consommations additionnelles
+                éventuelles sont communiquées à l’avance.
+              </p>
+              <p>
+                <b>Évolutions & devis</b>Toute nouvelle fonctionnalité majeure
+                ou modification spécifique fait l’objet d’un devis
+                complémentaire.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <div class="contact-methods mobile-card-rail">
+      <section class="method section-pad" id="methode">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">
+                <span>05</span><span>Simple, de bout en bout</span>
+              </div>
+              <h2>
+                Comment se déroule<br />votre projet<span class="heading-dot">
+                  ?</span
+                >
+              </h2>
+            </div>
+            <p>
+              Un accompagnement humain à chaque étape, de notre premier échange
+              à l’amélioration continue.
+            </p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-number">01</span>
+              <div>
+                <h3>Échange</h3>
+                <p>
+                  Nous découvrons votre activité, vos objectifs et vos besoins.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">02</span>
+              <div>
+                <h3>Proposition</h3>
+                <p>
+                  Nous recommandons la solution adaptée et présentons un budget
+                  clair.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">03</span>
+              <div>
+                <h3>Installation</h3>
+                <p>
+                  Nous paramétrons, configurons et testons votre automatisation.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">04</span>
+              <div>
+                <h3>Mise en service</h3>
+                <p>
+                  Votre solution est déployée et prête à accueillir vos clients.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">05</span>
+              <div>
+                <h3>Accompagnement</h3>
+                <p>
+                  Nous assurons le suivi, la maintenance et les ajustements
+                  continus.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-decoration" aria-hidden="true">✳</div>
+        <div class="container contact-layout">
+          <div>
+            <div class="section-kicker section-kicker-light">
+              <span>06</span><span>On en parle ?</span>
+            </div>
+            <p class="eyebrow">Prêt à transformer votre relation client ?</p>
+            <h2>
+              Votre prochaine<br />grande idée commence<br /><em
+                >par une conversation.</em
+              >
+            </h2>
+            <p class="contact-intro">
+              Discutons de votre projet et trouvons la solution idéale pour
+              votre entreprise.
+            </p>
+          </div>
+          <div class="contact-panel">
+            <span class="contact-panel-label">YOUSOUF INOVATION</span>
+            <strong>Sawadogo Steven Youssouf</strong>
+            <span class="contact-location">Abidjan, Côte d’Ivoire</span>
+            <a class="contact-phone" href="tel:+2250749359176"
+              >+225 07 49 35 91 76</a
+            >
             <a
-              class="contact-card reveal"
-              href="https://wa.me/2250749359176"
+              class="button button-lime contact-button"
+              href="https://wa.me/2250749359176?text=Bonjour%20YOUSOUF%20INOVATION%2C%20je%20souhaite%20discuter%20de%20mon%20projet."
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Me contacter sur WhatsApp au +225 07 49 35 91 76"
+              >Écrire sur WhatsApp <span aria-hidden="true">↗</span></a
             >
-              <span class="contact-icon whatsapp-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path
-                    d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.5-4.9a8.4 8.4 0 1 1 16-3.9Z"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M8.7 8.1c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .5l-.5.7c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3-.2 1.2-.7 1.6-.4.4-1 .6-1.6.5-.6-.1-1.4-.4-2.4-.9-1.4-.7-2.4-1.8-3.1-2.9-.7-1-.9-1.8-.9-2.5 0-.6.3-1.2.8-1.5Z"
-                    fill="currentColor"
-                  />
-                </svg>
-              </span>
-              <span class="contact-card-copy">
-                <span class="contact-label">WhatsApp</span>
-                <strong>+225 07 49 35 91 76</strong>
-                <span class="contact-action">Écrivez-moi directement</span>
-              </span>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a
-              class="contact-card reveal"
-              href="https://www.linkedin.com/in/sawadogo-steven-youssouf-1616421b7"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Voir mon profil LinkedIn"
-            >
-              <span class="contact-icon linkedin-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path
-                    d="M5.2 3.5a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2ZM3.4 9.2H7v11.3H3.4V9.2Zm5.8 0h3.4v1.5h.1a3.7 3.7 0 0 1 3.3-1.8c3.5 0 4.1 2.3 4.1 5.2v6.4h-3.6v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v5.8H9.2V9.2Z"
-                  />
-                </svg>
-              </span>
-              <span class="contact-card-copy">
-                <span class="contact-label">LinkedIn</span>
-                <strong>Steven Youssouf Sawadogo</strong>
-                <span class="contact-action">Découvrir mon profil</span>
-              </span>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a
-              class="contact-card contact-card-email reveal"
-              href="mailto:stevenyoussoufs@gmail.com"
-              aria-label="M’envoyer un e-mail à stevenyoussoufs@gmail.com"
-            >
-              <span class="contact-icon email-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <rect
-                    x="3.5"
-                    y="5.5"
-                    width="17"
-                    height="13"
-                    rx="2"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                  />
-                  <path
-                    d="m4.5 7 7.5 5.5L19.5 7"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </span>
-              <span class="contact-card-copy">
-                <span class="contact-label">E-mail</span>
-                <strong>stevenyoussoufs@gmail.com</strong>
-                <span class="contact-action">Envoyez-moi un message</span>
-              </span>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
-            </a>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container footer-content">
-        <p>
-          © <span id="currentYear"></span> <strong>Portfolio</strong> — Steven
-          Youssouf Sawadogo. Tous droits réservés.
-        </p>
-        <p class="footer-sub">
-          Automatisation Commerciale & Marketing intelligent
-        </p>
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#accueil"
+          ><span class="brand-mark" aria-hidden="true">Y</span
+          ><span>YOUSOUF <b>INOVATION</b></span></a
+        >
+        <p>Automatisez l’essentiel. Humanisez chaque échange.</p>
+        <span>© <span id="currentYear"></span> YOUSOUF INOVATION</span>
       </div>
     </footer>
-
     <script src="script.js"></script>
   </body>
 </html>
